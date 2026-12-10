@@ -20,7 +20,7 @@ object Constants {
         targets = listOf(
             // Confirmed working.
             AppTarget(
-                version = "26.4.10",
+                version = "26.10.10",
             ),
             // The patches match on unobfuscated class names and string literals of the bundled
             // Drivemode music SDK, so newer targets are expected to work as well.
