@@ -18,9 +18,9 @@ object Constants {
         // Honda red.
         appIconColor = 0xE60012,
         targets = listOf(
-            // Confirmed working.
+            // Target version.
             AppTarget(
-                version = "26.4.10",
+                version = "26.10.10",
             ),
             // The patches match on unobfuscated class names and string literals of the bundled
             // Drivemode music SDK, so newer targets are expected to work as well.
