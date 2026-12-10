@@ -12,7 +12,7 @@ import com.android.tools.smali.dexlib2.iface.instruction.OneRegisterInstruction
 /**
  * Apps added to the media browser whitelist by default.
  *
- * Both declare an `android.media.browse.MediaBrowserService` and an
+ * They declare an `android.media.browse.MediaBrowserService` and an
  * `android.intent.action.MEDIA_BUTTON` receiver, so RoadSync already discovers them as generic
  * music apps; whitelisting is what adds library browsing on top of transport control.
  */
@@ -22,6 +22,8 @@ private val DEFAULT_PACKAGES = listOf(
     // YouTube Music patched with Morphe.
     // MediaBrowserService: com.google.android.apps.youtube.music.mediabrowser.MusicBrowserService
     "app.morphe.android.apps.youtube.music",
+    // BitChord.
+    "com.music.bitchord",
 )
 
 /**
