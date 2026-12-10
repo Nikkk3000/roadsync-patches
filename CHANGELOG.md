@@ -1,3 +1,13 @@
+## [1.3.0-dev.1](https://github.com/Nikkk3000/roadsync-patches/compare/v1.2.2...v1.3.0-dev.1) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* trigger 26.10.10 build ([d159cc1](https://github.com/Nikkk3000/roadsync-patches/commit/d159cc15123f1c4338ad40d9e194246ea41a409f))
+
+### ✨ New Features
+
+* support Honda RoadSync 26.10.10 ([20a7a2e](https://github.com/Nikkk3000/roadsync-patches/commit/20a7a2eface2619b5063f80452b6bc8b83edf33d))
+
 ## [1.2.2](https://github.com/subenoeva/roadsync-patches/compare/v1.2.1...v1.2.2) (2026-08-26)
 
 ### 🐛 Bug Fixes
