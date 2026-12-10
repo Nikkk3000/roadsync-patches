@@ -18,7 +18,7 @@ object Constants {
         // Honda red.
         appIconColor = 0xE60012,
         targets = listOf(
-            // Confirmed working.
+            // Target version.
             AppTarget(
                 version = "26.10.10",
             ),
